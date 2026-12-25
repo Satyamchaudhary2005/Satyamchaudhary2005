@@ -3,7 +3,7 @@
   <h1>Satyam Chaudhary</h1>
   <h3>Full Stack Developer · Building scalable platforms, clean REST APIs &amp; products that ship</h3>
 
-  <a href="https://satyam-portfolio-yf95p93mtni.qoder.website"><img src="https://img.shields.io/badge/Portfolio-FF2B2B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://satyamchaudhary-portfolio-site.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-FF2B2B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/satyam-chaudhary-b3218237a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:satyamchaudhary1811@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://satyam-portfolio-yf95p93mtni.qoder.website/resume/Satyam-Chaudhary.pdf"><img src="https://img.shields.io/badge/Resume-111111?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
